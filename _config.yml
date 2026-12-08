@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Ng Szu Hui"
 title_separator          : "-"
 name                     : &name "Ng Szu Hui"
-description              : &description "Associate Professor at National University of Singapore"
+description              : &description "Professor at National University of Singapore"
 url                      : https://bonusisem.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "bonusisem.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Ng Szu Hui"
   avatar           : "prof_pic_crop.jpg"
-  bio              : "Associate Professor, \n\n Head of Department of Industrial Systems Engineering & Management, \n\n  National University of Singapore"
+  bio              : "Professor, \n\n Head of Department of Industrial Systems Engineering & Management, \n\n  National University of Singapore"
   location         : "Singapore"
   employer         :
   googlescholar    : "https://scholar.google.com/citations?user=N9QE_BYAAAAJ&hl=en&oi=ao"
