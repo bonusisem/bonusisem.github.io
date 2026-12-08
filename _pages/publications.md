@@ -99,7 +99,7 @@ for Black-Box Optimization</b>, Wang H., Zhang X., Ng S.H., Wang S. (2024)</td>
   <td>J2</td>
   <td><b>The Driving Forces and Environmental Impacts of Arctic Shipping</b>, Liu H., Yi W., Peng L., Liu Z., Luo Z., Rovenskaya E., Ng S.H., Strelkovskii N., Yan R., Wang X., Yang Z., He T., Zhang W., Cai F., Zhang Q., He K. (2026)</td>
   <td>Nature Reviews Earth &amp; Environment, 7, 343-358</td>
-  <td>Unavailable</td>
+  <td> </td>
 </tr>
 <tr>
   <td>J3</td>
@@ -467,7 +467,7 @@ for Black-Box Optimization</b>, Wang H., Zhang X., Ng S.H., Wang S. (2024)</td>
     <td>J65</td>
     <td><b>Reliability and Modelling of Systems Integrated with Firmware and Hardware</b>, Zhang T., Xie M., Tang L.C., Ng S.H. (2005)</td>
     <td>International Journal of Reliability, Quality and Safety Engineering, 12, no. 3, 227-240</td>
-    <td>Unavailable</td>
+    <td> </td>
 </tr>
 <tr>
     <td>J66</td>
@@ -489,7 +489,7 @@ for Black-Box Optimization</b>, Wang H., Zhang X., Ng S.H., Wang S. (2024)</td>
     <td>C1</td>
     <td><b>Constrained Simulation Optimization with Online Regime-Switching Input under Endogenous Censoring</b>, Xia J., Wang H., Wang S., Ng S.H. (2026)</td>
     <td>Proceedings of the Winter Simulation Conference 2026</td>
-    <td>Unavailable</td>
+    <td> </td>
   </tr>
   <tr>
     <td>C2</td>
@@ -500,7 +500,7 @@ for Black-Box Optimization</b>, Wang H., Zhang X., Ng S.H., Wang S. (2024)</td>
   <tr>
     <td>C3</td>
     <td><b>Convergence Rates of Constrained Expected Improvement</b>, Wang H., J Wang J., Dai Z., Chiang N., Ng S.H., CG Petra (2025)</td>
-    <td>Advances in Neural Information Processing Systems (NeurIPS),to appear</td>
+    <td>Advances in Neural Information Processing Systems (NeurIPS), 2025</td>
     <td><a href='https://arxiv.org/abs/2505.11323'>Download</a></td>
   </tr>
   <tr>
