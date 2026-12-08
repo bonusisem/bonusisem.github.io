@@ -85,6 +85,12 @@ for Black-Box Optimization</b>, Wang H., Zhang X., Ng S.H., Wang S. (2024)</td>
     <td>arXiv</td>
     <td><a href='https://arxiv.org/abs/2606.08438'>Download</a></td>
   </tr>
+  <tr>
+    <td>P8</td>
+    <td><b>Convergence Rates of Gaussian Process Thompson Sampling for Efficient Global Optimization</b>, Wang H., Zheng Y., Wang S., Ng S.H. (2026)</td>
+    <td>arXiv</td>
+    <td><a href='https://arxiv.org/abs/2610.19925'>Download</a></td>
+  </tr>
 </table>
 
 <h3>Journals</h3>
@@ -323,7 +329,7 @@ for Black-Box Optimization</b>, Wang H., Zhang X., Ng S.H., Wang S. (2024)</td>
     <td>J41</td>
     <td><b>False targets vs. protection in defending parallel systems against unintentional and intentional impacts</b>, Levitin G., Peng R., Xie M., Ng S.H., Haim H.B. (2012)</td>
     <td>International Journal of Performability Engineering, 8(5), 465-478</td>
-    <td></td>
+    <td><a href='https://www.ijpe-online.com/EN/Y2012/V8/I5/465'>Download</a></td>
 </tr>
 <tr>
     <td>J42</td>
