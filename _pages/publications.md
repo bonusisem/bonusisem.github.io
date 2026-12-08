@@ -99,7 +99,7 @@ for Black-Box Optimization</b>, Wang H., Zhang X., Ng S.H., Wang S. (2024)</td>
   <td>J2</td>
   <td><b>The Driving Forces and Environmental Impacts of Arctic Shipping</b>, Liu H., Yi W., Peng L., Liu Z., Luo Z., Rovenskaya E., Ng S.H., Strelkovskii N., Yan R., Wang X., Yang Z., He T., Zhang W., Cai F., Zhang Q., He K. (2026)</td>
   <td>Nature Reviews Earth &amp; Environment, 7, 343-358</td>
-  <td> </td>
+  <td><a href='https://www.nature.com/articles/s43017-026-00790-2'>Download</a></td>
 </tr>
 <tr>
   <td>J3</td>
